@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - PetsGO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">PetsGO</a></h1>
+                <p>Petshop Delivery</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="pedidos.html">Meus Pedidos</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="login.html">Login/Cadastro</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Mais</a>
+                        <div class="dropdown-content">
+                            <a href="#contato-footer">Contato</a>
+                            <a href="#sobre-nos">Quem Somos</a>
+                            <a href="https://maps.app.goo.gl/uockDR7H9zQyDsQk7">Loja Física</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Nossos Produtos</h1>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="cachorro">Cachorro</button>
+                <button class="filter-btn" data-filter="gato">Gato</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Produtos serão carregados via JavaScript -->
+            </div>
+        </div>
+    </main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <h2>PetsGO</h2>
+                    <p>Petshop Delivery</p>
+                </div>
+            </div>
+            
+            <div id="sobre-nos" class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>Somos uma petshop delivery comprometida em oferecer produtos de qualidade para seu pet com </p>
+                <p>toda a comodidade e agilidade que você merece.</p>
+                <p>Entregamos amor e cuidado em cada encomenda, garantindo a felicidade do seu companheiro.</p>
+            </div>
+            
+            <div id="contato-footer" class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@petsgo.com</p>
+                <p>Telefone: (11) 9999-9999</p>
+                <p>Horário: Seg-Sex 8h-18h</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Delivery para pets PetsGO – Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

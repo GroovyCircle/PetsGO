@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - PetsGO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">PetsGO</a></h1>
+                <p>Petshop Delivery</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="pedidos.html">Meus Pedidos</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="login.html">Login/Cadastro</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Mais</a>
+                        <div class="dropdown-content">
+                            <a href="#contato-footer">Contato</a>
+                            <a href="#sobre-nos">Quem Somos</a>
+                            <a href="https://maps.app.goo.gl/uockDR7H9zQyDsQk7">Loja Física</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Meu Carrinho</h1>
+            
+            <div id="empty-cart" class="empty-cart">
+                <p>Seu carrinho está vazio</p>
+                <a href="produtos.html" class="btn btn-primary">Continuar Comprando</a>
+            </div>
+            
+            <div id="cart-content" class="cart-content">
+                <div class="cart-items" id="cart-items">
+                    <!-- Itens do carrinho serão carregados via JavaScript -->
+                </div>
+                
+                <div class="cart-summary">
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">R$ 0,00</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Frete:</span>
+                        <span id="frete">R$ 0,00</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total">R$ 0,00</span>
+                    </div>
+                    
+                    <div class="cart-buttons">
+                        <a href="produtos.html" class="btn btn-secondary">Continuar Comparando</a>
+                        <button id="finalizar-pedido" class="btn btn-primary">Finalizar Pedido</button>
+                    </div>
+                </div>
+                <!-- Adicionar esta seção após o cart-summary no carrinho.html -->
+                <div class="shipping-info">
+                    <h3>Endereço de Entrega</h3>
+                    
+                    <!-- Formulário de CEP e Endereço -->
+                    <div class="address-section">
+                        <h4>Informe o CEP para entrega</h4>
+                        
+                        <div class="form-group">
+                            <label for="cep-carrinho">CEP</label>
+                            <div class="cep-input-group">
+                                <input type="text" id="cep-carrinho" maxlength="9" placeholder="00000-000" required>
+                                <button type="button" id="buscar-cep-carrinho" class="btn btn-secondary btn-small">Buscar CEP</button>
+                            </div>
+                        </div>
+                        
+                        <div id="campos-endereco" style="display: none;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="logradouro-carrinho">Logradouro</label>
+                                    <input type="text" id="logradouro-carrinho" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="numero-carrinho">Número</label>
+                                    <input type="text" id="numero-carrinho" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="complemento-carrinho">Complemento</label>
+                                <input type="text" id="complemento-carrinho">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bairro-carrinho">Bairro</label>
+                                    <input type="text" id="bairro-carrinho" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cidade-carrinho">Cidade</label>
+                                    <input type="text" id="cidade-carrinho" readonly>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="estado-carrinho">Estado</label>
+                                <input type="text" id="estado-carrinho" readonly>
+                            </div>
+                            
+                            <button type="button" id="confirmar-endereco" class="btn btn-primary">Usar Este Endereço</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Exibição do endereço confirmado -->
+                    <div id="endereco-confirmado" style="display: none; margin-top: 15px; padding: 15px; background: var(--gray-light); border-radius: var(--border-radius);">
+                        <h4>Endereço de Entrega Confirmado:</h4>
+                        <div id="endereco-display"></div>
+                        <button id="editar-endereco" class="btn btn-secondary btn-small" style="margin-top: 10px;">Editar Endereço</button>
+                    </div>
+                    
+                    <div id="resultado-frete" style="margin-top: 15px;"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <h2>PetsGO</h2>
+                    <p>Petshop Delivery</p>
+                </div>
+            </div>
+            
+            <div id="sobre-nos" class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>Somos uma petshop delivery comprometida em oferecer produtos de qualidade para seu pet com </p>
+                <p>toda a comodidade e agilidade que você merece.</p>
+                <p>Entregamos amor e cuidado em cada encomenda, garantindo a felicidade do seu companheiro.</p>
+            </div>
+            
+            <div id="contato-footer" class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@petsgo.com</p>
+                <p>Telefone: (11) 9999-9999</p>
+                <p>Horário: Seg-Sex 8h-18h</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Delivery para pets PetsGO – Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

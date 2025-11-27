@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Cadastro - PetsGO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">PetsGO</a></h1>
+                <p>Petshop Delivery</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="pedidos.html">Meus Pedidos</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                    <li><a href="login.html">Login/Cadastro</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Mais</a>
+                        <div class="dropdown-content">
+                            <a href="#contato-footer">Contato</a>
+                            <a href="#sobre-nos">Quem Somos</a>
+                            <a href="#">Loja Física</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="cadastro">Cadastro</button>
+                </div>
+                
+                <div id="login" class="tab-content active">
+                    <h2>Login</h2>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="login-email">E-mail</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Senha</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Entrar</button>
+                        <a href="#" class="forgot-password">Esqueci minha senha</a>
+                        <p class="switch-tab">Não tem conta? <a href="#" class="switch-to-cadastro">Criar Conta</a></p>
+                    </form>
+                </div>
+                
+                <div id="cadastro" class="tab-content">
+                    <h2>Cadastro</h2>
+                    <form id="cadastro-form">
+                        <div class="form-group">
+                            <label for="cadastro-nome">Nome Completo</label>
+                            <input type="text" id="cadastro-nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cadastro-email">E-mail</label>
+                            <input type="email" id="cadastro-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cadastro-telefone">Telefone</label>
+                            <input type="tel" id="cadastro-telefone" required>
+                        </div>
+                        
+                        <!-- Campos de Endereço -->
+                        <div class="address-section">
+                            <h3>Endereço de Entrega</h3>
+                            
+                            <div class="form-group">
+                                <label for="cadastro-cep">CEP</label>
+                                <div class="cep-input-group">
+                                    <input type="text" id="cadastro-cep" maxlength="9" required>
+                                    <button type="button" id="buscar-cep" class="btn btn-secondary btn-small">Buscar CEP</button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cadastro-logradouro">Logradouro</label>
+                                    <input type="text" id="cadastro-logradouro" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cadastro-numero">Número</label>
+                                    <input type="text" id="cadastro-numero" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cadastro-complemento">Complemento</label>
+                                <input type="text" id="cadastro-complemento">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cadastro-bairro">Bairro</label>
+                                    <input type="text" id="cadastro-bairro" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cadastro-cidade">Cidade</label>
+                                    <input type="text" id="cadastro-cidade" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cadastro-estado">Estado</label>
+                                <input type="text" id="cadastro-estado" maxlength="2" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cadastro-password">Senha</label>
+                            <input type="password" id="cadastro-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cadastro-confirm">Confirmar Senha</label>
+                            <input type="password" id="cadastro-confirm" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Cadastrar</button>
+                        <p class="switch-tab">Já tem conta? <a href="#" class="switch-to-login">Fazer Login</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <h2>PetsGO</h2>
+                    <p>Petshop Delivery</p>
+                </div>
+            </div>
+            
+            <div id="sobre-nos" class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>Somos uma petshop delivery comprometida em oferecer produtos de qualidade para seu pet com </p>
+                <p>toda a comodidade e agilidade que você merece.</p>
+                <p>Entregamos amor e cuidado em cada encomenda, garantindo a felicidade do seu companheiro.</p>
+            </div>
+            
+            <div id="contato-footer" class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@petsgo.com</p>
+                <p>Telefone: (11) 9999-9999</p>
+                <p>Horário: Seg-Sex 8h-18h</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Delivery para pets PetsGO – Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/cep.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
